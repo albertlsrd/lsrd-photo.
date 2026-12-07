@@ -1,0 +1,3 @@
+[build]
+  command = 'unzip -o "LSRD Photo.zip" -d dist'
+  publish = "dist"
